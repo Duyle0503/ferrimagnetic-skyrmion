@@ -15,4 +15,8 @@ Extract the archive and follow the commands in its README.md to regenerate Figur
 | Table S3 | `data/chi_vs_a.csv` |
 | `fsky.melnikov_kappa` | Function `melnikov_kappa(delta)` in `code/fsky.py` |
 
-The archive also contains the minimum-energy path, spin configurations, aggregate event counts, rates, and analysis scripts. The empirical simulation-to-Langer rate ratio is distinct from the Melnikov–Meshkov factor implemented in the code.
+The archive also contains the minimum-energy path, spin configurations, aggregate event counts, rates, and analysis scripts. The empirical simulation-to-Langer rate ratio is distinct from the Mel'nikov–Meshkov factor implemented in the code; no reported number uses that function.
+
+## Changes
+
+- **2026-12:** corrected the normalization of `melnikov_kappa` (prefactor 1/(2π) instead of 1/π; the first version returned the square of the factor) and the corresponding expression in the Supplemental Material. Table captions in the Supplemental Material now give the paths of the files in this repository. No reported number, table or figure changes.
